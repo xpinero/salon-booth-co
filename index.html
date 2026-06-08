@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Salon Booth Co. — professional hair styling, cutting, and coloring in a refined salon environment. Booth rentals available.">
+  <title>The Salon Booth Co. — Hair Styling & Booth Rentals</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="logo">
+        The Salon Booth Co.
+        <span>Hair Styling & Booth Rentals</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#stylists">Stylists</a>
+        <a href="booth-rental.html">Booth Rental</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__bg hero__bg--salon" role="img" aria-label="Modern salon styling stations with black chairs and white walls"></div>
+      <div class="container hero__content">
+        <span class="eyebrow">Welcome</span>
+        <h1>Refined hair care.<br>Room to grow.</h1>
+        <p class="lead">A professional salon focused on styling, cutting, and color — with private booths available for independent stylists.</p>
+        <div class="hero__actions">
+          <a href="#stylists" class="btn btn--light">Meet Our Stylists</a>
+          <a href="booth-rental.html" class="btn btn--outline-light">Rent a Booth</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container split-grid">
+        <div>
+          <span class="eyebrow">About Us</span>
+          <h2>A salon built for craft and community</h2>
+          <p class="lead" style="margin-top: 1rem;">The Salon Booth Co. is a clean, modern space dedicated to exceptional hair services. We offer styling, cutting, and coloring in an elegant, gender-neutral environment where every client feels at ease.</p>
+          <p style="margin-top: 1.25rem; color: var(--gray-700);">For stylists, we provide four fully equipped booths available for weekly rental — giving you the freedom to build your own clientele on your own schedule.</p>
+        </div>
+        <div class="split-grid__image">
+          <img src="images/salon-wash.svg" alt="Salon wash stations and styling chairs in black and white interior" width="800" height="600">
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section section--muted">
+      <div class="container">
+        <div class="section-header section-header--center">
+          <span class="eyebrow">Services</span>
+          <h2>What we offer</h2>
+          <p class="lead">Focused expertise in three core services — nothing more, nothing less.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__number">01</div>
+            <h3>Hair Styling</h3>
+            <p>Polished finishes for everyday wear or special occasions. Blowouts, sets, and finishing tailored to your look.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__number">02</div>
+            <h3>Hair Cutting</h3>
+            <p>Precision cuts for women, men, and children. From classic shapes to modern textures, shaped to suit you.</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__number">03</div>
+            <h3>Hair Coloring</h3>
+            <p>Full color, highlights, lowlights, and toning. Thoughtful placement and formulas for natural or bold results.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stylists" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Our Stylists</span>
+          <h2>Independent artists in our space</h2>
+          <p class="lead">Each stylist rents a private booth and brings their own expertise. Book directly with the stylist of your choice.</p>
+        </div>
+        <div class="stylist-grid">
+          <article class="stylist-card">
+            <div class="stylist-card__photo">
+              <img src="images/jennifer-king.svg" alt="Jennifer Lynn King, stylist at The Salon Booth Co." width="400" height="500">
+            </div>
+            <div class="stylist-card__body">
+              <p class="stylist-card__booth">Booth 1 · Occupied</p>
+              <h3>Jennifer Lynn King</h3>
+              <p class="stylist-card__specialties">Jennifer specializes in family haircuts, color, extensions, shampoo sets, and perms. She welcomes clients of all ages and takes pride in making every visit comfortable and personal.</p>
+              <p class="stylist-card__contact">Contact Jennifer: <a href="tel:6156179270">615-617-9270</a></p>
+            </div>
+          </article>
+
+          <article class="stylist-card">
+            <div class="stylist-card__photo stylist-card__photo--placeholder" aria-hidden="true">
+              <span>02</span>
+            </div>
+            <div class="stylist-card__body">
+              <p class="stylist-card__booth">Booth 2 · Available</p>
+              <h3>Your Name Here</h3>
+              <p class="stylist-card__specialties">This booth is currently available for rent. Interested in joining The Salon Booth Co.? Visit our booth rental page or send us a message below.</p>
+              <p class="stylist-card__contact"><a href="booth-rental.html">Learn about booth rental →</a></p>
+            </div>
+          </article>
+
+          <article class="stylist-card">
+            <div class="stylist-card__photo stylist-card__photo--placeholder" aria-hidden="true">
+              <span>03</span>
+            </div>
+            <div class="stylist-card__body">
+              <p class="stylist-card__booth">Booth 3 · Available</p>
+              <h3>Your Name Here</h3>
+              <p class="stylist-card__specialties">This booth is currently available for rent. Set your own hours, build your clientele, and work in a professional environment designed for independent stylists.</p>
+              <p class="stylist-card__contact"><a href="booth-rental.html">Learn about booth rental →</a></p>
+            </div>
+          </article>
+
+          <article class="stylist-card">
+            <div class="stylist-card__photo stylist-card__photo--placeholder" aria-hidden="true">
+              <span>04</span>
+            </div>
+            <div class="stylist-card__body">
+              <p class="stylist-card__booth">Booth 4 · Available</p>
+              <h3>Your Name Here</h3>
+              <p class="stylist-card__specialties">This booth is currently available for rent. Enjoy a fully equipped workspace with wash stations, shared amenities, and the freedom to run your business your way.</p>
+              <p class="stylist-card__contact"><a href="booth-rental.html">Learn about booth rental →</a></p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="container">
+        <div class="availability-banner">
+          <div>
+            <span class="eyebrow" style="color: rgba(250,250,250,0.5);">Booth Availability</span>
+            <h2>Three booths open for rent</h2>
+            <p class="lead" style="color: rgba(250,250,250,0.75); margin-top: 0.75rem;">$180 per week · Four total booths · Flexible scheduling once you're set up</p>
+            <div class="availability-stats">
+              <div class="stat">
+                <div class="stat__number">3</div>
+                <div class="stat__label">Available</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number">1</div>
+                <div class="stat__label">Occupied</div>
+              </div>
+              <div class="stat">
+                <div class="stat__number">$180</div>
+                <div class="stat__label">Per Week</div>
+              </div>
+            </div>
+          </div>
+          <div>
+            <a href="booth-rental.html" class="btn btn--light">View Booth Details</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section--muted">
+      <div class="container">
+        <div class="split-grid">
+          <div>
+            <span class="eyebrow">Contact</span>
+            <h2>Get in touch</h2>
+            <p class="lead" style="margin-top: 1rem;">Interested in renting a booth or booking an appointment? Send us a message and we'll get back to you shortly.</p>
+            <p style="margin-top: 1.5rem; color: var(--gray-700);">
+              <strong>Phone:</strong> <a href="tel:6156179270" style="text-decoration: underline; text-underline-offset: 3px;">615-617-9270</a>
+            </p>
+          </div>
+          <div>
+            <form class="form contact-form" action="#" method="post">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input type="text" id="name" name="name" required autocomplete="name">
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone</label>
+                  <input type="tel" id="phone" name="phone" required autocomplete="tel">
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required autocomplete="email">
+              </div>
+              <div class="form-group">
+                <label for="interest">I'm interested in</label>
+                <select id="interest" name="interest" required>
+                  <option value="">Select an option</option>
+                  <option value="booth-rental">Renting a booth</option>
+                  <option value="appointment">Booking an appointment</option>
+                  <option value="general">General inquiry</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Tell us a bit about what you're looking for…"></textarea>
+              </div>
+              <button type="submit" class="btn">Send Message</button>
+            </form>
+            <div class="form-success" role="status">
+              <p><strong>Thank you!</strong> Your message has been received. We'll be in touch soon.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div>
+          <h4>The Salon Booth Co.</h4>
+          <p>Professional hair styling, cutting, and coloring — with booth rentals for independent stylists.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <p><a href="#about">About</a></p>
+          <p><a href="#services">Services</a></p>
+          <p><a href="#stylists">Stylists</a></p>
+          <p><a href="booth-rental.html">Booth Rental</a></p>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <p><a href="tel:6156179270">615-617-9270</a></p>
+          <p><a href="#contact">Send a message</a></p>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <p>&copy; 2026 The Salon Booth Co. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
